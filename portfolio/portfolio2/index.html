@@ -1,0 +1,630 @@
+{% load static %}  👈 ADD THIS AT THE VERY TOP
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>personal advanced Portfolio | Uncover the Truth</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="portfolio.css" />
+  </head>
+
+  <body>
+    <script src="{% static 'js/script.js' %}"></script>
+    <div class="particles" id="particles"></div>
+
+    <div class="celebration" id="celebration"></div>
+
+    <nav class="hidden-nav">
+      <div class="nav-icon" data-title="Home">
+        <i class="fas fa-home"></i>
+      </div>
+      <div class="nav-icon" data-title="About">
+        <i class="fas fa-user-secret"></i>
+      </div>
+      <div class="nav-icon" data-title="Timeline">
+        <i class="fas fa-stream"></i>
+      </div>
+      <div class="nav-icon" data-title="Skills">
+        <i class="fas fa-cogs"></i>
+      </div>
+      <div class="nav-icon" data-title="Work">
+        <i class="fas fa-briefcase"></i>
+      </div>
+      <div class="nav-icon" data-title="Testimonial">
+        <i class="fas fa-quote-right"></i>
+      </div>
+      <div class="nav-icon" data-title="Contact">
+        <i class="fas fa-terminal"></i>
+      </div>
+    </nav>
+
+    <div class="easter-egg">
+      <i class="fas fa-question"></i>
+    </div>
+
+    <div class="secret-modal">
+      <div class="modal-content">
+        <div class="close-modal">
+          <i class="fas fa-times"></i>
+        </div>
+        <h2>Secret Unlocked</h2>
+        <p>
+          You've discovered my hidden passion for creating mysterious digital
+          experiences!
+        </p>
+        <p>
+          This curiosity and attention to detail is what I bring to every
+          project.
+        </p>
+        <p class="glitch" data-text="Congratulations!">Congratulations!</p>
+        <div class="details-btn-container">
+          <button class="project-details-btn" id="secret-close">
+            Continue Exploring
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="access-modal">
+      <div class="access-content">
+        <h2 class="access-title">ACCESS DENIED</h2>
+        <p class="access-text">
+          You must first "Enter the Void" to access this content.<br />Initiate
+          the sequence from the main terminal.
+        </p>
+        <button class="access-btn">Acknowledge</button>
+      </div>
+    </div>
+
+    <div class="hidden-section" id="password-section">
+      <div class="hidden-section-content">
+        <h2>Restricted Access</h2>
+        <p>Enter the secret code to proceed:</p>
+        <input
+          type="password"
+          class="password-input"
+          placeholder="Enter code"
+        />
+        <p class="password-hint">
+          Hint: Send a message through the contact form to receive the code
+        </p>
+        <div>
+          <button class="submit-btn" id="submit-password">Submit</button>
+          <button class="project-details-btn" id="close-password">
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-modal" id="project1-modal">
+      <div class="modal-content">
+        <div class="close-modal">
+          <i class="fas fa-times"></i>
+        </div>
+        <h2 class="modal-title">Project Chimera</h2>
+        <p class="modal-desc">
+          A stealth interface for managing digital assets across multiple
+          dimensions with quantum encryption and AI-driven security protocols.
+        </p>
+        <ul class="modal-features">
+          <li>Quantum-resistant encryption algorithms</li>
+          <li>Cross-dimensional asset synchronization</li>
+          <li>AI-powered threat detection</li>
+          <li>Zero-knowledge proof authentication</li>
+        </ul>
+        <button class="project-details-btn close-btn">Close Project</button>
+      </div>
+    </div>
+
+    <div class="project-modal" id="project2-modal">
+      <div class="modal-content">
+        <div class="close-modal">
+          <i class="fas fa-times"></i>
+        </div>
+        <h2 class="modal-title">Nexus Network</h2>
+        <p class="modal-desc">
+          Encrypted communication platform with self-destructing messages and
+          decentralized architecture for ultimate privacy.
+        </p>
+        <ul class="modal-features">
+          <li>End-to-end quantum encryption</li>
+          <li>Decentralized message routing</li>
+          <li>Self-destructing messages with custom timers</li>
+          <li>Zero data retention policy</li>
+        </ul>
+        <button class="project-details-btn close-btn">Close Project</button>
+      </div>
+    </div>
+
+    <div class="project-modal" id="project3-modal">
+      <div class="modal-content">
+        <div class="close-modal">
+          <i class="fas fa-times"></i>
+        </div>
+        <h2 class="modal-title">Oblivion OS</h2>
+        <p class="modal-desc">
+          A secure operating system that leaves no trace behind, with built-in
+          privacy features and anti-forensic capabilities.
+        </p>
+        <ul class="modal-features">
+          <li>Memory-only operation (no disk writing)</li>
+          <li>Integrated VPN and Tor routing</li>
+          <li>Automated digital footprint cleaning</li>
+          <li>Hardware-level encryption support</li>
+        </ul>
+        <button class="project-details-btn close-btn">Close Project</button>
+      </div>
+    </div>
+
+    <section id="hero">
+      <div class="hero-content">
+        <h1 class="hero-title glitch" data-text="The Code Hides the Truth">
+          The Code Hides the Truth
+        </h1>
+        <p class="hero-subtitle typewriter">
+          Exploring the digital unknown, one line at a time...
+        </p>
+        <button class="explore-btn">Enter the Void</button>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title fade-in">Behind the Code</h2>
+      <div class="about-content">
+        <div class="profile-img-container fade-in">
+          <img
+            class="profile-img"
+            src="victar.jpg"
+            alt="Profile Image"
+          />
+        </div>
+        <div class="bio-text fade-in">
+          <p>
+            I am a digital enigma, a creator of experiences that live between
+            the lines of code and design.
+          </p>
+          <p>
+            My journey began in the shadows of the internet, learning the
+            ancient arts of programming and design. Now I craft experiences that
+            challenge perception and invite exploration.
+          </p>
+          <p>
+            Specializing in front-end alchemy, I transform ideas into
+            interactive realities that captivate and engage.
+          </p>
+          <p class="monospace">
+            > Current focus: WebGL experiences both frontend and backened and cyber security.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <h2 class="section-title fade-in">Chronicles of Progress</h2>
+      <div class="timeline-container fade-in">
+        <div class="timeline">
+          <div class="timeline-connector"></div>
+
+          <div class="timeline-category">
+            <div class="timeline-category-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3 class="timeline-category-title">Education</h3>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot" data-year="2022"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2020 - 2022</div>
+              <h3 class="timeline-title">Digital Arts</h3>
+              <div class="timeline-place">kirinyaga University</div>
+              <p class="timeline-desc">
+                Specialized in interactive design and experiential storytelling.
+              </p>
+              <div class="timeline-hover-content">
+                <p>
+                  Unlocked secrets of user psychology and interactive narrative
+                  design.
+                </p>
+                <ul>
+                  <li>Thesis: "Designing Mystery in Digital Experiences"</li>
+                  <li>Research in web interface design</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot" data-year="2020"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2016 - 2020</div>
+              <h3 class="timeline-title">Bachelor of Computer Science</h3>
+              <div class="timeline-place">kirinyaga university</div>
+              <p class="timeline-desc">
+                Focus on front-end development and user experience design. Minor
+                in digital arts.
+              </p>
+              <div class="timeline-hover-content">
+                <p>Discovered the intersection of code and creativity.</p>
+                <ul>
+                  <li>Developed first functionaful website</li>
+                  <li>Lead designer for Doxa Nation website</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-category">
+            <div class="timeline-category-icon">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <h3 class="timeline-category-title">Professional Journey</h3>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot" data-year="2022-P"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2022 - Present</div>
+              <h3 class="timeline-title">Senior UX Engineer</h3>
+              <div class="timeline-place">Nexus Technologies</div>
+              <p class="timeline-desc">
+                Leading front-end development for immersive web experiences.
+                Implementing cutting-edge interaction patterns.
+              </p>
+              <div class="timeline-hover-content">
+                <p>
+                  Currently exploring the boundaries of interactive
+                  storytelling.
+                </p>
+                <ul>
+                  <li>Developed proprietary encryption UI system</li>
+                  <li>Created award-winning mystery-based onboarding flows</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot" data-year="2020-22"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2020 - 2022</div>
+              <h3 class="timeline-title">Front-end Developer</h3>
+              <div class="timeline-place">Digital Shadows Inc.</div>
+              <p class="timeline-desc">
+                Created interactive web applications with focus on performance
+                and user engagement.
+              </p>
+              <div class="timeline-hover-content">
+                <p>
+                  Mastered the art of hidden interactions and subtle animations.
+                </p>
+                <ul>
+                  <li>Built 15+ mystery-themed web applications</li>
+                  <li>Pioneered "progressive disclosure" design patterns</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot" data-year="2018-20"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">2018 - 2020</div>
+              <h3 class="timeline-title">UI Designer</h3>
+              <div class="timeline-place">Enigma Studios</div>
+              <p class="timeline-desc">
+                Designed interfaces for various digital products with focus on
+                usability and aesthetic appeal.
+              </p>
+              <div class="timeline-hover-content">
+                <p>
+                  Began journey into the world of mysterious user interfaces.
+                </p>
+                <ul>
+                  <li>Designed 20+ cryptic logo identities</li>
+                  <li>Developed first "easter egg" hunting system</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="skills">
+      <h2 class="section-title fade-in">Digital Arsenal</h2>
+      <div class="skills-container fade-in">
+        <div class="skill-category">
+          <h3 class="skill-category-title">Front-end Technologies</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">HTML5/CSS3</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="95%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">React.js</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Vue.js</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-category-title">Design & Tools</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">UI/UX Design</span>
+                <span class="skill-percentage">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Figma</span>
+                <span class="skill-percentage">92%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="92%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Adobe Creative Suite</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">WebGL/Three.js</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2 class="section-title fade-in">Hidden Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card fade-in">
+          <div class="project-content">
+            <h3 class="project-title">Project Chimera</h3>
+            <p class="project-desc">
+              A stealth interface for managing digital assets across multiple
+              dimensions.
+            </p>
+            <button
+              class="project-details-btn detail-btn"
+              data-modal="project1-modal"
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+        <div class="project-card fade-in" data-modal="project2-modal">
+          <div class="project-content">
+            <h3 class="project-title">Nexus Network</h3>
+            <p class="project-desc">
+              Encrypted communication platform with self-destructing messages.
+            </p>
+            <button
+              class="project-details-btn detail-btn"
+              data-modal="project2-modal"
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+        <div class="project-card fade-in" data-modal="project3-modal">
+          <div class="project-content">
+            <h3 class="project-title">Oblivion OS</h3>
+            <p class="project-desc">
+              A secure operating system that leaves no trace behind.
+            </p>
+            <button
+              class="project-details-btn detail-btn"
+              data-modal="project3-modal"
+            >
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <h2 class="section-title fade-in">Echoes of Collaboration</h2>
+      <div class="testimonials-container fade-in">
+        <div class="testimonials-slider">
+          <div class="testimonial-item">
+            <div class="testimonial-content">
+              <p>
+                Working with this developer was like uncovering hidden treasures
+                of creativity. Their ability to translate complex ideas into
+                intuitive interfaces is unparalleled.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-image"></div>
+              <div class="author-details">
+                <h4>moti yego</h4>
+                <p>web developer/p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item">
+            <div class="testimonial-content">
+              <p>
+                The mysterious approach to problem-solving brought fresh
+                perspectives to our projects. The solutions were not just
+                functional but told a story.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-image"></div>
+              <div class="author-details">
+                <h4>isaac kimaiyo</h4>
+                <p>experienced web developer</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item">
+            <div class="testimonial-content">
+              <p>
+                A true digital alchemist who turns concepts into gold. The
+                attention to detail and innovative thinking elevated our
+                platform beyond expectations.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-image"></div>
+              <div class="author-details">
+                <h4>juma jamin</h4>;,
+                <p>machine learning expert</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-nav">
+          <button class="testimonial-prev">
+            <i class="fas
+            fa-chevron-left"></i>
+          </button>
+          <button class="testimonial-next">
+            <i class="fas
+            fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title fade-in">Initiate Contact</h2>
+      <div class="terminal fade-in">
+        <div class="transmission-overlay" id="transmission-overlay">
+          <div class="transmission-content">
+            <h3>TRANSMISSION IN PROGRESS</h3>
+            <div class="transmission-progress">
+              <div class="transmission-progress-bar" id="progress-bar"></div>
+            </div>
+            <p class="monospace" id="transmission-text">
+              Initializing secure connection...
+            </p>
+            <div
+              class="secret-code-reveal"
+              id="secret-code-reveal"
+              style="display: none"
+            >
+              <p>
+                Secret code received: <span class="monospace">EN1GM4-2025</span>
+              </p>
+              <p>Use this code to unlock hidden content!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="terminal-header">
+          <div class="terminal-title">secure_connection.exe</div>
+          <div class="terminal-controls">
+            <div class="control close"></div>
+            <div class="control minimize"></div>
+            <div class="control maximize"></div>
+          </div>
+        </div>
+        <div class="terminal-body">
+          <p class="monospace">Establishing secure connection...</p>
+          <p class="monospace">Connection encrypted [✓]</p>
+          <p class="monospace">Enter your details to initiate contact:</p>
+          <div class="input-line">
+            <span class="prompt">> </span>
+            <input
+              type="text"
+              class="terminal-input"
+              placeholder="Your name"
+              id="contact-name"
+            />
+          </div>
+          <div class="input-line">
+            <span class="prompt">> </span>
+            <input
+              type="email"
+              class="terminal-input"
+              placeholder="Your email"
+              id="contact-email"
+            />
+          </div>
+          <div class="input-line">
+            <span class="prompt">> </span>
+            <input
+              type="text"
+              class="terminal-input"
+              placeholder="Message"
+              id="contact-message"
+            />
+          </div>
+        </div>
+        <button class="submit-btn" id="transmit-btn">Transmit</button>
+      </div>
+    </section>
+    
+    <script src="portfolio.js"></script> 
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  </body>
+</html>
